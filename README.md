@@ -94,6 +94,7 @@ Many of my projects run entirely on your own machine without requiring cloud ser
 | [wsl-backup-restore](https://github.com/mithraskuipers/wsl-backup-restore) | Interactive PowerShell scripts to easily back up and restore WSL distributions on Windows. | - |
 | [PSKeyMapper](https://github.com/mithraskuipers/PSKeyMapper) | Remap keys to other keys and key combinations. | - |
 | [F13-F24](https://github.com/mithraskuipers/F13-F24) | Create keybindings using F13-F24 keys, useful for old mainframe systems. | - |
+| [quick-rdp-launcher](https://github.com/mithraskuipers/quick-rdp-launcher) | Lightweight Windows launcher for Remote Desktop, with username prompts and a TCP 3389 connectivity check. | - |
 
 ### 🐧 Linux & Networking
 
