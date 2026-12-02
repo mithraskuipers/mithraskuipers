@@ -1,119 +1,91 @@
-# Hi, I'm Mithras! 👋🖥️🚀
+<div align="center">
 
-<p>
-  <a href="https://www.linkedin.com/in/mithraskuipers/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=mithraskuipers&style=for-the-badge" alt="Profile Views" />
-</p>
+<img src="koi/koi.gif" width="200" alt="My koi" />
 
-<img src="koi/koi.gif" width="256" alt="My koi" />
+# Hi, I'm Mithras 👋
 
-## About Me
+**Offensive Security Consultant** with a background in software engineering and AI.
+I build local-first, privacy-friendly tools that run on your own machine.
 
-I'm an Offensive Security Consultant with experience in software engineering and artificial intelligence. My projects range from penetration testing utilities and networking tools to AI-powered applications, desktop software, and browser-based utilities. A significant part of my work also involves developing small hobby projects and tasks for friends and family, all with a strong emphasis on local-first, privacy-friendly design.
+<a href="https://www.linkedin.com/in/mithraskuipers/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/mithraskuipers?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
+<img src="https://komarev.com/ghpvc/?username=mithraskuipers&style=for-the-badge&color=blue" alt="Profile views" />
 
-Many of my projects run entirely on your own machine without requiring cloud services or external APIs.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+</div>
+
+---
+
+## About
+
+My projects range from penetration testing utilities and networking tools to AI-powered apps, desktop software, and browser-based utilities. A good part of my work is small hobby projects and favours for friends and family. Most tools need no cloud services or external APIs, and your data stays on your machine.
 
 ## Projects
 
-### 🤖 AI & Machine Learning
+| Category&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Project&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Demo |
+|:--|:--|:--|:--:|
+| **🤖 AI** | [Subtitler](https://github.com/mithraskuipers/Subtitler) | Batch-transcribe videos into subtitles with Whisper. |  |
+|  | [CodeOCR](https://github.com/mithraskuipers/CodeOCR) | OCR tool for extracting code from images. |  |
+|  | [Model Harbor](https://github.com/mithraskuipers/model-harbor) | Find and download LLMs from Hugging Face. |  |
+|  | [ollama-docker-manager](https://github.com/mithraskuipers/ollama-docker-manager) | Terminal UI for managing Ollama Docker models. |  |
+|  | [llama-cpp-docker](https://github.com/mithraskuipers/llama-cpp-docker) | Run llama.cpp in Docker. |  |
+|  | [local-rag-manager](https://github.com/mithraskuipers/local-rag-manager) | Private, local semantic and keyword search over your documents. |  |
+|  | [MangaUpscaler](https://github.com/mithraskuipers/MangaUpscaler) | AI image upscaling for manga. |  |
+|  | [system-prompt-library](https://github.com/mithraskuipers/system-prompt-library) | System prompts for LLMs across various topics. |  |
+| **🔐 Security** | [websec-auditor](https://github.com/mithraskuipers/websec-auditor-chrome-ext) | Chrome extension for pentesters: headers, cookies, TLS, page issues. |  |
+|  | [PySecureFS](https://github.com/mithraskuipers/PySecureFS) | Secure local file server. |  |
+|  | [cobol-notes](https://github.com/mithraskuipers/cobol-notes) | COBOL notes, including security risks and SQL injection. |  |
+| **🌐 Web** | [Trailmarks](https://github.com/mithraskuipers/Trailmarks) | Geotagged photos to an interactive trail map, fully client-side. | [Live](https://mithraskuipers.github.io/Trailmarks/) |
+|  | [Obsidian Vault Image Organizer](https://github.com/mithraskuipers/ObsidianVaultImageOrganizer) | Audit, repair and clean up image references in a vault. | [Live](https://mithraskuipers.github.io/ObsidianVaultImageOrganizer) |
+|  | [NinDeals](https://github.com/mithraskuipers/NinDeals) | Biggest Nintendo eShop discounts, filterable. No backend. | [Live](https://mithraskuipers.github.io/NinDeals) |
+|  | [Verlof Planner](https://github.com/mithraskuipers/VerlofPlanner) | Leave planner for the Dutch calendar. | [Live](https://mithraskuipers.github.io/VerlofPlanner) |
+|  | [Pokémon Cards Binder](https://github.com/mithraskuipers/PokemonCardBinder) | Browse and organise a Pokémon card collection. | [Live](https://mithraskuipers.github.io/PokemonCardBinder) |
+|  | [Waypoint](https://github.com/mithraskuipers/Waypoint) | Browser app hosted on GitHub Pages. | [Live](https://mithraskuipers.github.io/Waypoint) |
+|  | [DocCombiner](https://github.com/mithraskuipers/DocCombiner) | Combine PDFs, DOCX, TXT and Markdown. |  |
+|  | [DocSplitter](https://github.com/mithraskuipers/DocSplitter) | Split documents locally. |  |
+|  | [VideoInputMonitor](https://github.com/mithraskuipers/VideoInputMonitor) | Webcam preview and diagnostics. |  |
+| **📚 Learning** | [Raycasting](https://github.com/mithraskuipers/InteractiveLearning-Raycasting) | Interactive raycasting tutorial. | [Live](https://mithraskuipers.github.io/InteractiveLearning-Raycasting/) |
+|  | [Raytracing](https://github.com/mithraskuipers/InteractiveLearning-Raytracing) | Interactive ray tracing tutorial. | [Live](https://mithraskuipers.github.io/InteractiveLearning-Raytracing/) |
+|  | [Reinforcement Learning](https://github.com/mithraskuipers/InteractiveLearning-ReinforcementLearning) | Interactive RL tutorial. | [Live](https://mithraskuipers.github.io/InteractiveLearning-ReinforcementLearning) |
+|  | [Monty Hall](https://github.com/mithraskuipers/InteractiveLearning-MontyHall) | Interactive explanation of the Monty Hall problem. | [Live](https://mithraskuipers.github.io/InteractiveLearning-MontyHall) |
+|  | [Morse Code](https://github.com/mithraskuipers/InteractiveLearning-MorseCode) | Koch training, telegraph key and translator. | [Live](https://mithraskuipers.github.io/InteractiveLearning-MorseCode) |
+| **🧩 Extensions** | [SelectiveHistory](https://github.com/mithraskuipers/SelectiveHistory) | Auto-remove browsing history for selected sites. |  |
+|  | [IPInsight](https://github.com/mithraskuipers/IPInsight) | Display your current IP address. |  |
+|  | [Amazon Marketplace Offers](https://github.com/mithraskuipers/tampermonkey-amazon-marketplace-offers) | Tampermonkey userscript for Amazon marketplace offers. |  |
+| **🎬 Media** | [VideoReviewTool](https://github.com/mithraskuipers/VideoReviewTool) | Snapshot slideshow per video to keep, delete or sort in bulk. |  |
+|  | [yt-dlp-downloader](https://github.com/mithraskuipers/yt-dlp-downloader) | Bulk video downloads with parallel progress and retries. |  |
+|  | [tiktok-live-downloader](https://github.com/mithraskuipers/tiktok-live-downloader) | Records TikTok livestreams as soon as they start. |  |
+|  | [SoundRelay](https://github.com/mithraskuipers/SoundRelay) | Stream synchronized audio to phones. |  |
+|  | [RetroTV](https://github.com/mithraskuipers/RetroTV) | Self-hosted TV channel simulator. |  |
+|  | [EasyMask](https://github.com/mithraskuipers/EasyMask) | Convert MP4s into transparent GIFs. |  |
+|  | [PyImgStitcher](https://github.com/mithraskuipers/PyImgStitcher) | Merge scrolling screenshots (Python). |  |
+|  | [PSImgStitcher](https://github.com/mithraskuipers/PSImgStitcher) | Merge scrolling screenshots (PowerShell). |  |
+| **💙 Windows** | [PSDocInspector](https://github.com/mithraskuipers/PSDocInspector) | Keyword search across Office, PDF and text files, with OCR. |  |
+|  | [PSScreenshotTool](https://github.com/mithraskuipers/PSScreenshotTool) | Tray app for timed screenshots. |  |
+|  | [PSEasyFT](https://github.com/mithraskuipers/PSEasyFT) | Windows file transfer utility. |  |
+|  | [PSKeyMapper](https://github.com/mithraskuipers/PSKeyMapper) | Remap keys to other keys and key combinations. |  |
+|  | [F13-F24](https://github.com/mithraskuipers/F13-F24) | Keybindings on F13 to F24 for old mainframe systems. |  |
+|  | [quick-rdp-launcher](https://github.com/mithraskuipers/quick-rdp-launcher) | Remote Desktop launcher with a port 3389 check. |  |
+|  | [wsl-backup-restore](https://github.com/mithraskuipers/wsl-backup-restore) | Back up and restore WSL distributions. |  |
+| **🐧 Linux and Pi** | [fcopy](https://github.com/mithraskuipers/fcopy) | File copy and move daemon with a web UI that survives reboots. |  |
+|  | [fstab-manager](https://github.com/mithraskuipers/fstab-manager) | Bash TUI to safely add and remove drives in /etc/fstab. |  |
+|  | [EasyFT](https://github.com/mithraskuipers/EasyFT) | Linux file transfer utility. |  |
+|  | [usb-wifi-diagnostics](https://github.com/mithraskuipers/usb-wifi-diagnostics) | USB Wi-Fi troubleshooting toolkit. |  |
+|  | [Wifi-SiteSurvey-Pi](https://github.com/mithraskuipers/wifi-sitesurvey-pi) | Walk around with a Pi and watch live signal data on your phone. |  |
+|  | [Usb2Wifi-Printer](https://github.com/mithraskuipers/usb2wifi-printer) | Share a USB printer over Wi-Fi from a Pi. |  |
+|  | [PiNetAP](https://github.com/mithraskuipers/PiNetAP) | Raspberry Pi access point manager. |  |
+|  | [pi-gpio-lcd-toolkit](https://github.com/mithraskuipers/pi-gpio-lcd-toolkit) | Raspberry Pi LCD toolkit. |  |
+| **🐍 Data** | [YouTube Miner](https://github.com/mithraskuipers/YTCommentMiner) | Search YouTube by topic, collect and search comments. |  |
+|  | [python_datascience_tools](https://github.com/mithraskuipers/python_datascience_tools) | Data science utilities. |  |
 
-| Repository | Description | Live Demo |
-|:-----------|:------------|:---------:|
-| [Subtitler](https://github.com/mithraskuipers/Subtitler) | Batch-transcribe videos into subtitles using Whisper. | - |
-| [CodeOCR](https://github.com/mithraskuipers/CodeOCR) | OCR tool for extracting code from images. | - |
-| [ollama-docker-manager](https://github.com/mithraskuipers/ollama-docker-manager) | Terminal UI for managing Ollama Docker models. | - |
-| [MangaUpscaler](https://github.com/mithraskuipers/MangaUpscaler) | AI image upscaling for manga. | - |
-| [system-prompt-library](https://github.com/mithraskuipers/system-prompt-library) | Collection of system prompts for LLMs across various topics. | - |
-| [Model Harbor](https://github.com/mithraskuipers/model-harbor) | Cross-platform app for finding and downloading LLMs from Hugging Face. | - |
-| [Llama.cpp Docker]([https://github.com/mithraskuipers/model-harbor](https://github.com/mithraskuipers/llama-cpp-docker)) | - | - |
+<div align="center">
 
-
-### 🎬 Media Tools
-
-| Repository | Description | Live Demo |
-|:-----------|:------------|:---------:|
-| [EasyMask](https://github.com/mithraskuipers/EasyMask) | Convert MP4s into transparent GIFs. | - |
-| [PyImgStitcher](https://github.com/mithraskuipers/PyImgStitcher) | Merge scrolling screenshots. | - |
-| [PSImgStitcher](https://github.com/mithraskuipers/PSImgStitcher) | PowerShell image stitcher. | - |
-| [VideoReviewTool](https://github.com/mithraskuipers/VideoReviewTool) | A local Flask app that builds a snapshot slideshow for each video in a folder so you can quickly delete, keep, or sort large batches with single keypresses. | - |
-| [RetroTV](https://github.com/mithraskuipers/RetroTV) | Self-hosted TV channel simulator. | - |
-| [SoundRelay](https://github.com/mithraskuipers/SoundRelay) | Stream synchronized audio to phones. | - |
-| [yt-dlp-downloader](https://github.com/mithraskuipers/yt-dlp-downloader) | Local web dashboard for bulk-downloading videos from a list of URLs with yt-dlp. Paste links, pick a folder, and watch parallel downloads with live progress and automatic retries. | - |
-
-### 🌐 Browser Applications
-
-| Repository | Description | Live Demo |
-|:-----------|:------------|:---------:|
-| [DocCombiner](https://github.com/mithraskuipers/DocCombiner) | Combine PDFs, DOCX, TXT and Markdown. | - |
-| [DocSplitter](https://github.com/mithraskuipers/DocSplitter) | Split documents locally. | - |
-| [VideoInputMonitor](https://github.com/mithraskuipers/VideoInputMonitor) | Webcam preview and diagnostics. | - |
-| [Trailmarks](https://github.com/mithraskuipers/Trailmarks) | Turn a folder of geotagged photos/videos into an interactive trail map. Trailmarks reads EXIF GPS data client-side and plots waypoints on a topo map with distance stats, thumbnails, and a lightbox viewer. No upload, no backend. | [🌐 Live](https://mithraskuipers.github.io/Trailmarks/) |
-| [ObsidianVaultImageOrganizer](https://github.com/mithraskuipers/ObsidianVaultImageOrganizer) | Audit, repair, consolidate, and clean up image references in an Obsidian vault, entirely client-side using the File System Access API, no plugin or upload required. | [🌐 Live](https://mithraskuipers.github.io/ObsidianVaultImageOrganizer) |
-| [Pokémon Cards Binder](https://github.com/mithraskuipers/PokemonCardBinder) | - | [🌐 Live](https://mithraskuipers.github.io/PokemonCardBinder) |
-| [Verlof Planner](https://github.com/mithraskuipers/VerlofPlanner) | - | [🌐 Live](https://mithraskuipers.github.io/VerlofPlanner) |
-| [Waypoint](https://github.com/mithraskuipers/Waypoint) | - | [🌐 Live](http://mithraskuipers.github.io/Waypoint) |
-| [NinDeals](https://github.com/mithraskuipers/NinDeals) | Static web app that scans the Nintendo eShop catalog and shows the biggest discounts, filterable by console, price and discount percentage. No backend required. | [🌐 Live](https://mithraskuipers.github.io/NinDeals) |
-
-### 📚 Educational
-
-| Repository | Description | Live Demo |
-|:-----------|:------------|:---------:|
-| [Interactive Learning: Raycasting](https://github.com/mithraskuipers/InteractiveLearning-Raycasting) | Interactive raycasting tutorial. | [🌐 Live](https://mithraskuipers.github.io/InteractiveLearning-Raycasting/) |
-| [Interactive Learning: Raytracing](https://github.com/mithraskuipers/InteractiveLearning-Raytracing) | Interactive ray tracing tutorial. | [🌐 Live](https://mithraskuipers.github.io/InteractiveLearning-Raytracing/) |
-| [Interactive Learning: Reinforcement Learning](https://github.com/mithraskuipers/InteractiveLearning-ReinforcementLearning) | Interactive RL tutorial. | [🌐 Live](https://mithraskuipers.github.io/InteractiveLearning-ReinforcementLearning) |
-| [Interactive Learning: Monty Hall](https://github.com/mithraskuipers/InteractiveLearning-MontyHall) | Interactive explanation of the Monty Hall problem. | [🌐 Live](https://mithraskuipers.github.io/InteractiveLearning-MontyHall) |
-| [Interactive Learning: Morse Code](https://github.com/mithraskuipers/InteractiveLearning-MorseCode) | Learn to read and send Morse code in your browser. Koch method training, a working telegraph key, and a text ⇄ Morse translator. | [🌐 Live](https://mithraskuipers.github.io/InteractiveLearning-MorseCode) |
-| [cobol-notes](https://github.com/mithraskuipers/cobol-notes) | COBOL programming notes, including security risks and SQL injection. | N/A |
-
-### 🧩 Browser Extensions
-
-| Repository | Description | Live Demo |
-|:-----------|:------------|:---------:|
-| [SelectiveHistory](https://github.com/mithraskuipers/SelectiveHistory) | Automatically remove browsing history for selected sites. | - |
-| [IPInsight](https://github.com/mithraskuipers/IPInsight) | Display your current IP address. | - |
-| [websec-auditor](https://github.com/mithraskuipers/websec-auditor-chrome-ext) | Chrome extension for pentesters. Checks security headers, cookie hijack risk, TLS and certificate info, and page level issues, with clear filtering. | - |
-| [websec-auditor-chrome-ext]([https://github.com/mithraskuipers/websec-auditor-chrome-ext](https://github.com/mithraskuipers/tampermonkey-amazon-marketplace-offers)) | Chrome extension for pentesters. Checks security headers, cookie hijack risk, TLS and certificate info, and page level issues, with clear filtering. | - |
-
-
-### 🐍 Python
-
-| Repository | Description | Live Demo |
-|:-----------|:------------|:---------:|
-| [PySecureFS](https://github.com/mithraskuipers/PySecureFS) | Secure local file server. | - |
-| [PiNetAP](https://github.com/mithraskuipers/PiNetAP) | Raspberry Pi access point manager. | - |
-| [tiktok-live-downloader](https://github.com/mithraskuipers/tiktok-live-downloader) | A password protected Flask dashboard that watches TikTok usernames and automatically records their livestreams the moment they go live. | - |
-| [python_datascience_tools](https://github.com/mithraskuipers/python_datascience_tools) | Data science utilities. | - |
-
-### 💙 PowerShell
-
-| Repository | Description | Live Demo |
-|:-----------|:------------|:---------:|
-| [PSScreenshotTool](https://github.com/mithraskuipers/PSScreenshotTool) | Tray application for timed screenshots. | - |
-| [PSImgStitcher](https://github.com/mithraskuipers/PSImgStitcher) | Screenshot stitching utility. | - |
-| [PSEasyFT](https://github.com/mithraskuipers/PSEasyFT) | Windows file transfer utility. | - |
-| [PSDocInspector](https://github.com/mithraskuipers/PSDocInspector) | Local Windows keyword-search tool across folders of Office docs, PDFs, and text files, with a browser UI and built-in OCR for scanned PDFs. | - |
-| [wsl-backup-restore](https://github.com/mithraskuipers/wsl-backup-restore) | Interactive PowerShell scripts to easily back up and restore WSL distributions on Windows. | - |
-| [PSKeyMapper](https://github.com/mithraskuipers/PSKeyMapper) | Remap keys to other keys and key combinations. | - |
-| [F13-F24](https://github.com/mithraskuipers/F13-F24) | Create keybindings using F13-F24 keys, useful for old mainframe systems. | - |
-| [quick-rdp-launcher](https://github.com/mithraskuipers/quick-rdp-launcher) | Lightweight Windows launcher for Remote Desktop, with username prompts and a TCP 3389 connectivity check. | - |
-| [local-rag-manager](https://github.com/mithraskuipers/local-rag-manager) | Local RAG Manager indexes your documents for private, local semantic and keyword search, with an optional browser UI and OpenCode integration. | - |
-
-### 🐧 Linux & Networking
-
-| Repository | Description | Live Demo |
-|:-----------|:------------|:---------:|
-| [usb-wifi-diagnostics](https://github.com/mithraskuipers/usb-wifi-diagnostics) | USB Wi-Fi troubleshooting toolkit. | - |
-| [pi-gpio-lcd-toolkit](https://github.com/mithraskuipers/pi-gpio-lcd-toolkit) | Raspberry Pi LCD toolkit. | - |
-| [EasyFT](https://github.com/mithraskuipers/EasyFT) | Linux file transfer utility. | - |
-| [Wifi-SiteSurvey-Pi](https://github.com/mithraskuipers/wifi-sitesurvey-pi) | Portable Wi-Fi site survey tool for Raspberry Pi. Carry the Pi and a USB dongle around your house while watching live signal strength and channel data on your phone, so you can find dead zones and pick the best AP spot as you walk. | - |
-| [Usb2Wifi-Printer](https://github.com/mithraskuipers/usb2wifi-printer) | Share a USB printer over Wi-Fi from a Raspberry Pi, plus a web app to print from any device on the LAN | - |
-| [fstab-manager](https://github.com/mithraskuipers/fstab-manager) | Interactive Bash TUI for Debian/Linux to safely add and remove external hard drives in /etc/fstab. Auto-detects connected drives, mounts them under /mnt/ by UUID, and always uses nofail/x-systemd.automount so your system still boots if a drive is unplugged. | - |
-| [fcopy](https://github.com/mithraskuipers/fcopy) | Self-hosted file copy and move daemon with a web UI, built to keep transfers running after you close the tab or reboot. | - |
-
-### 🔎 Research & Data Mining
-
-| Repository | Description | Live Demo |
-|:-----------|:------------|:---------:|
-| [YouTube Miner](https://github.com/mithraskuipers/YTCommentMiner) | Search YouTube by topic, collect/search comments. | - |
+</div>
