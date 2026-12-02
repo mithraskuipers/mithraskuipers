@@ -27,6 +27,8 @@ Many of my projects run entirely on your own machine without requiring cloud ser
 | [MangaUpscaler](https://github.com/mithraskuipers/MangaUpscaler) | AI image upscaling for manga. | - |
 | [system-prompt-library](https://github.com/mithraskuipers/system-prompt-library) | Collection of system prompts for LLMs across various topics. | - |
 | [Model Harbor](https://github.com/mithraskuipers/model-harbor) | Cross-platform app for finding and downloading LLMs from Hugging Face. | - |
+| [Llama.cpp Docker]([https://github.com/mithraskuipers/model-harbor](https://github.com/mithraskuipers/llama-cpp-docker)) | - | - |
+
 
 ### 🎬 Media Tools
 
